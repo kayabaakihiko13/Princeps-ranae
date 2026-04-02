@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Pangeran Kodok Adventure</title>
+  <link rel="icon" href="frog-icon.jpg">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    canvas {
+      border: 4px solid #2d3748;
+      background: linear-gradient(to bottom, #1a1a2e, #16213e, #0f3460, #533483);
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6), inset 0 0 100px rgba(99, 102, 241, 0.1);
+      border-radius: 8px;
+    }
+
+    body {
+      touch-action: none;
+      overflow: hidden;
+      background: #0f0f1a;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-900 flex items-center justify-center h-screen overflow-hidden">
+
+  <div class="relative flex flex-col items-center">
+    <canvas id="gameCanvas" width="1000" height="500" class="max-w-full h-auto"></canvas>
+
+    <div class="fixed bottom-10 left-10 lg:hidden z-10">
+      <div id="btn-dpad"
+        class="w-24 h-24 bg-gray-500/40 border-2 border-white/30 rounded-full flex items-center justify-center text-white text-xs font-bold select-none active:bg-gray-700 active:scale-95 transition-all">
+        D-PAD</div>
+    </div>
+
+    <div class="fixed bottom-10 right-10 lg:hidden flex gap-8 z-10">
+      <div id="btn-jump"
+        class="w-24 h-24 bg-blue-500/40 border-2 border-white/30 rounded-full flex items-center justify-center text-white text-xs font-bold select-none active:bg-blue-700 active:scale-95 transition-all">
+        LOMPAT</div>
+      <div id="btn-fire"
+        class="w-24 h-24 bg-red-500/40 border-2 border-white/30 rounded-full flex items-center justify-center text-white text-xs font-bold select-none active:bg-red-700 active:scale-95 transition-all">
+        API</div>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+
+</html>
